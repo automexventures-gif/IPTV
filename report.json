@@ -1,0 +1,3145 @@
+{
+  "tested_at": "2027-01-02T10:38:14.211Z",
+  "total": 1509,
+  "working": 887,
+  "failed": 622,
+  "seconds": 117,
+  "failure_reasons": {
+    "HTTP 429": 245,
+    "HTTP 404": 126,
+    "HTTP 403": 87,
+    "UND_ERR_CONNECT_TIMEOUT": 32,
+    "ENOTFOUND": 28,
+    "variant: HTTP 404": 28,
+    "HTTP 500": 19,
+    "CERT_HAS_EXPIRED": 6,
+    "HTTP 502": 6,
+    "ECONNREFUSED": 6,
+    "segment: HTTP 404 (stale)": 5,
+    "timeout": 5,
+    "segment: HTTP 403": 4,
+    "ERR_TLS_CERT_ALTNAME_INVALID": 4,
+    "HTTP 400": 3,
+    "HTTP 503": 3,
+    "Cannot read properties of null (reading 'getReader')": 3,
+    "HTTP 504": 3,
+    "not a valid m3u8 (maybe an HTML error page)": 2,
+    "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR": 2,
+    "HTTP 421": 2,
+    "segment: HTTP 503": 1,
+    "no segments listed": 1,
+    "ECONNRESET": 1
+  },
+  "failed_streams": [
+    {
+      "id": "DreamWorksChannelAsia.us@SD",
+      "url": "http://nmk.ioapk.com:5050/4gtv-live017/index.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "SouthPark.us@CA",
+      "url": "https://jmp2.uk/plu-62bdb1c5e25122000798ac79.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "SouthParkCartmanCollection.us@CA",
+      "url": "https://jmp2.uk/plu-65df4934f7f0af0008c32545.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "SouthParkKennyCollection.us@CA",
+      "url": "https://jmp2.uk/plu-65df47f428730900089f83ac.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "SouthParkKyleCollection.us@CA",
+      "url": "https://jmp2.uk/plu-65df49b30d45610008172c5b.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "SouthParkStanCollection.us@CA",
+      "url": "https://jmp2.uk/plu-65df48ba28730900089f8480.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "SouthParkWelcometoCanada.us@CA",
+      "url": "https://jmp2.uk/plu-663115d923e24f000843b49c.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "DiscoveryTurbo.uk@SD",
+      "url": "http://37.49.224.5/stream/13/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "PlutoTVCars.us@SD",
+      "url": "https://jmp2.uk/plu-5812b3a4249444e05d09cc46.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TopGear.uk@SD",
+      "url": "https://jmp2.uk/plu-636adc255bcf470007d6e0e2.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "AusbizTV.au@SD",
+      "url": "https://d9quh89lh7dtw.cloudfront.net/public-output/index.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "BNNBloomberg.ca@SD",
+      "url": "https://pe-ak-lp01a-9c9media.akamaized.net/live/News1BNNDigi/p/dash/00000001/1bba52dc66e4c68e/manifest.mpd",
+      "error": "HTTP 400"
+    },
+    {
+      "id": "FoxBusinessNetwork.us@SD",
+      "url": "https://tvsen6.aynaott.com/foxbusiness/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "BeverlyHillbillies.us@US",
+      "url": "https://jmp2.uk/plu-5f7796e470510900070d4e3d.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ClassicTVCrimeDrama.us@SD",
+      "url": "https://jmp2.uk/plu-61325c4f982acd000723287e.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ClassicTVDrama.us@SD",
+      "url": "https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ClassicTVFamilies.us@US",
+      "url": "https://jmp2.uk/plu-61325d18f5166c00081b84e0.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ClassicTVFamilies.us@CA",
+      "url": "https://jmp2.uk/plu-62e91af00c43540007f2bb43.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "HogansHeroes.us@SD",
+      "url": "https://jmp2.uk/plu-68939e206727ec919bb39061.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVClassicTVVariety.us@CA",
+      "url": "https://jmp2.uk/plu-68d25c623175a2780d051d3a.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVRetroCrimeAction.us@CA",
+      "url": "https://jmp2.uk/plu-69aee8a1acb7eb0bb68df641.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVRetroCrimeDrama.us@CA",
+      "url": "https://jmp2.uk/plu-630f1e6073bd1800082107f0.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PutoTVClassicTVCrimeDrama.us@CA",
+      "url": "https://jmp2.uk/plu-696e61287d2afdec4ff2cb75.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TheAndyGriffithShow.us@SD",
+      "url": "https://jmp2.uk/plu-60f75178e7f8aa0007e9c259.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TheAndyGriffithShow.us@CA",
+      "url": "https://jmp2.uk/plu-62e9145ec07f2a00070e68dc.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TheCarolBurnettShow.us@SD",
+      "url": "https://carolburnett-vizio.amagi.tv/playlist.m3u8",
+      "error": "segment: HTTP 403"
+    },
+    {
+      "id": "TheLoveBoat.us@SD",
+      "url": "https://jmp2.uk/plu-5f7794a788d29000079d2f07.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "WantedDeadorAlive.us@SD",
+      "url": "https://aegis-cloudfront-1.tubi.video/d5171dc7-f8c6-469c-81eb-e1ffaaed5721/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "WesternTV.us@SD",
+      "url": "https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "BETThrowbacks.us@SD",
+      "url": "https://jmp2.uk/plu-61326275b3c86a00078e4833.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "BlackFamilySitcoms.us@SD",
+      "url": "https://jmp2.uk/plu-686d61503484d6073283059d.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "BritishComedy.us@CA",
+      "url": "https://jmp2.uk/plu-638e11951177840007fdd6b2.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "CheersPlusFrasier.us@SD",
+      "url": "https://jmp2.uk/plu-66ba495ffe11e5000881f049.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ClassicTVComedy.us@SD",
+      "url": "https://jmp2.uk/plu-5f15e32b297f96000768f928.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ComedyCentral.us@East",
+      "url": "https://tvnow.hostless.app/comedy-central.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "ComedyCentral.us@CA",
+      "url": "https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ComedyCentralAnimation.us@SD",
+      "url": "https://jmp2.uk/plu-64f8a949f5b5e4000862467c.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ComedyCentralPlutoTV.us@US",
+      "url": "https://jmp2.uk/plu-5ca671f215a62078d2ec0abf.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ComedyDynamics.us@SD",
+      "url": "https://comedydynamics-plex-ingest.cinedigm.com/playlist.m3u8",
+      "error": "CERT_HAS_EXPIRED"
+    },
+    {
+      "id": "FunnyAF.us@SD",
+      "url": "https://jmp2.uk/plu-580e87ff497c73ba2f321dd3.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Gagsnetwork.us@SD",
+      "url": "http://stream.mcquack.net/458/index.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "HumorMill.us@SD",
+      "url": "https://damkf751d85s1.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HumorMill-DistroTV/152.m3u8?ads.vf=3I7CXmxz7vK",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "ILoveLucy.us@SD",
+      "url": "https://jmp2.uk/plu-634f3011f4fff20007431641.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ILoveLucy.us@CA",
+      "url": "https://jmp2.uk/plu-63a2f1dda0d69700078b7cba.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "KevinHartsLOLNetwork.us@SD",
+      "url": "https://d1kt53vrikzr5o.cloudfront.net/v1/lol_lolnetwork_5/samsungheadend_us/latest/main/hls/playlist.m3u8",
+      "error": "HTTP 502"
+    },
+    {
+      "id": "Laff.us@SD",
+      "url": "http://tvsen7.aynascope.net/laff/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "MorePlutoTVComedy.us@CA",
+      "url": "https://jmp2.uk/plu-62e91c3add66e00007eeb24c.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MoreTVSitcoms.us@SD",
+      "url": "https://jmp2.uk/plu-6132619f9ddaa50007e7dd86.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlanetFun.uk@SD",
+      "url": "http://66.102.126.10:8000/play/a02k/index.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "PlutoTVComedy.us@US",
+      "url": "https://jmp2.uk/plu-5a4d3a00ad95e4718ae8d8db.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVComedy.us@CA",
+      "url": "https://jmp2.uk/plu-62e92178946c8000079a3160.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Ridiculousness.us@SD",
+      "url": "https://jmp2.uk/plu-6996296087742204bff43147.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "SitcomLegends.us@SD",
+      "url": "https://jmp2.uk/plu-633354b63df9700007f6a1b7.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "SketchyAF.us@SD",
+      "url": "https://jmp2.uk/plu-67882c1c7b11714b795c2008.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TheBeverlyHillbillies.us@CA",
+      "url": "https://jmp2.uk/plu-6565fefdc917a50008485cc6.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TVLandSitcoms.us@SD",
+      "url": "https://jmp2.uk/plu-5c2d64ffbdf11b71587184b8.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "AmericasTestKitchen.us@SD",
+      "url": "https://jmp2.uk/plu-5e84f54a82f05300080e6746.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "GordonRamsaysHellsKitchen.us@SD",
+      "url": "https://aegis-cloudfront-1.tubi.video/c8364f36-c60b-4a39-8d86-0b92db4611c0/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "ATXN3.us@SD",
+      "url": "https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(c55d1594-ad62-7434-aa17-4d71adb80f99)/index.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "BXArts.us@SD",
+      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "BXCulture.us@SD",
+      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ChannelS.uk@SD",
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "KIIOLD104.us@SD",
+      "url": "https://streamer1.connectto.com/AABC_WEB_1201/index.m3u8",
+      "error": "HTTP 503"
+    },
+    {
+      "id": "MISTelevizija.au@SD",
+      "url": "https://5afd52b55ff79.streamlock.net/MISTV/myStream/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "NYXT.us@SD",
+      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-10/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "PardesiTV.ca@SD",
+      "url": "http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "AnimalPlanet.uk@SD",
+      "url": "http://37.49.224.5/stream/10/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "BBCEarth.uk@Turkiye",
+      "url": "https://nord.ayakkabiparti.lol/bbc/index.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "BBCFour.uk@UK",
+      "url": "https://cdn.stmify.com/bbc/stream/BBC_FOUR/hevc_iptv_mse_v0.mpd",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "BritBoxMysteries.us@SD",
+      "url": "https://aegis-cloudfront-1.tubi.video/c95700f8-e51c-4a36-ad46-56f70fc9f1d9/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "Crime360.us@SD",
+      "url": "https://jmp2.uk/plu-657880c46e4f6a00087404d0.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "DiscoveryHistory.uk@SD",
+      "url": "http://37.49.224.5/stream/12/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "DocumentaryPlus.us@International",
+      "url": "https://1d153317c8db4250b3789601274e2402.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-887-DOCUMENTARYINTERNATIONAL-DOCUMENTARYPLUS/mt/documentaryplus/887/hls/master/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "Docurama.us@SD",
+      "url": "https://docurama-plex-ingest.cinedigm.com/playlist.m3u8",
+      "error": "CERT_HAS_EXPIRED"
+    },
+    {
+      "id": "FBIFiles.us@UK",
+      "url": "https://jmp2.uk/plu-62bdaa32a1b2fd00076693e8.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "InkMaster.us@SD",
+      "url": "https://jmp2.uk/plu-60807fd5db701400078219c2.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "InkMaster.us@CA",
+      "url": "https://jmp2.uk/plu-655f2d713944b60008bc7e90.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "LoveNature.ca@SD",
+      "url": "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "NationalGeographic.uk@SD",
+      "url": "http://82.47.42.44/stream/405/index.m3u8",
+      "error": "ECONNREFUSED"
+    },
+    {
+      "id": "NationalGeographic.us@HDEast",
+      "url": "http://198.58.104.90:8989/natgeo/index.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "NationalGeographicWild.us@HDEast",
+      "url": "http://198.58.104.90:8989/natgeowild/index.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "OnTheCase.us@UK",
+      "url": "https://jmp2.uk/plu-62cd971cec90c20007081050.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVHistory.us@US",
+      "url": "https://jmp2.uk/plu-5a4d35dfa5c02e717a234f86.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVParanormal.us@US",
+      "url": "https://jmp2.uk/plu-5adf96e3e738977e2c31cb04.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVParanormal.us@CA",
+      "url": "https://jmp2.uk/plu-62e92a58f3e4290007290c96.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVScience.us@US",
+      "url": "https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Reelz.us@SD",
+      "url": "http://23.237.104.106:8080/USA_REELZ/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "SensingMurder.us@UK",
+      "url": "https://jmp2.uk/plu-5e9ed47c26ebb000074af566.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "SpikePlutoTV.us@SD",
+      "url": "https://jmp2.uk/plu-5812bcc8237a6ff45d16c407.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TeenMom.us@SD",
+      "url": "https://jmp2.uk/plu-6127e12ed140e900077e7b6f.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TotalCrime.ca@CA",
+      "url": "https://aegis-cloudfront-1.tubi.video/b062c287-a170-47df-99e4-f5dcd441ee59/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "CloudflareTV.us@SD",
+      "url": "https://cloudflare.tv/hls/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CMAC2.us@SD",
+      "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CreaTVChannel28.us@SD",
+      "url": "https://reflect-creatv.cablecast.tv/live-14/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "DetroitChannel22.us@SD",
+      "url": "https://reflect-detroit-vod.cablecast.tv/live-3/live/stream-3/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "GillettePublicAccessTelevisionChannel189.us@SD",
+      "url": "https://securestream11.champds.com/LIVE/GilletteWYLIVE3/GilletteWYLIVE3.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "HCTVEducationalAccessChannel.us@SD",
+      "url": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "KBEV.us@SD",
+      "url": "https://s3-us-west-2.amazonaws.com/beverly-hills-high-school.castus-vod/live/ch1/video.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "KCAT.us@SD",
+      "url": "https://reflect-kcat-live.cablecast.tv/live-2/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "KOCTChannel19.us@SD",
+      "url": "https://securestream10.champds.com/LIVE/KOCTCALIVE2/KOCTCALIVE2.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "LA36.us@SD",
+      "url": "https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "MCPSSTV.us@SD",
+      "url": "https://5b200f5268ceb.streamlock.net/MCPSS/MCPSS247.smil/playlist.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "MonroeCommunityMediaEducationChannel.us@SD",
+      "url": "https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "MSTV.us@SD",
+      "url": "https://reflect-mcsb-vod.cablecast.tv/live-16/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "PBS.us@KHET",
+      "url": "https://khetdt.lls.pbs.org/out/v1/7ec7903413294b72bb64f83963d8ea9b/index.m3u8",
+      "error": "Cannot read properties of null (reading 'getReader')"
+    },
+    {
+      "id": "PBS.us@WNJT",
+      "url": "https://wnjtdt.lls.pbs.org/out/v1/e62efd8d4f92403996425fc389df0ffd/index.m3u8",
+      "error": "Cannot read properties of null (reading 'getReader')"
+    },
+    {
+      "id": "PSDTV.us@SD",
+      "url": "https://reflect-broadcast-psdschools.cablecast.tv/live-6/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "StLuciePublicSchools.us@SD",
+      "url": "https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "AmericasNextTopModel.us@SD",
+      "url": "https://jmp2.uk/plu-68757c45759366af05b3b199.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "BeyondtheGates.us@SD",
+      "url": "https://jmp2.uk/plu-687ff00ff6bc08130f16ab81.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "BigBrother.us@SD",
+      "url": "https://jmp2.uk/plu-6661f11a41af6400080e90d8.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "BondiRescue.us@CA",
+      "url": "https://jmp2.uk/plu-66166989635c7500084105a2.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "CarChase.us@SD",
+      "url": "https://jmp2.uk/plu-65244c403fd33c0008ffff31.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Cineaventura.us@SD",
+      "url": "https://jmp2.uk/plu-60fb2f47c133270007327375.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "DatingDisasters.us@SD",
+      "url": "https://jmp2.uk/plu-651f239d9c7aeb0008286823.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "DCCMakingtheTeam.us@SD",
+      "url": "https://jmp2.uk/plu-5d40855b3fb0855028c99b6f.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "DiscoveryChannel.uk@UK",
+      "url": "http://37.49.224.5/stream/11/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "EKeepingUp.us@SD",
+      "url": "https://xumo-xumoent-vc-117-a3ga4.fast.nbcuni.com/live/master.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "ElRey.us@SD",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=1544",
+      "error": "HTTP 400"
+    },
+    {
+      "id": "ElectricNow.us@SD",
+      "url": "https://amg01705-amg01705c1-amgplt0095.playout.now3.amagi.tv/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "FEVATV.ca@SD",
+      "url": "https://d21x3vavxu7p2x.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/DistroTV-MuxIP-FEVATV/416.m3u8?ads.vf=nn5CUAdOxVu",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "FreebieTV.us@SD",
+      "url": "https://d1h1d6qoy9vnra.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Freebie-Plex/187.m3u8",
+      "error": "HTTP 504"
+    },
+    {
+      "id": "FX.us@East",
+      "url": "https://tvsen7.aynascope.net/fx/index.m3u8",
+      "error": "CERT_HAS_EXPIRED"
+    },
+    {
+      "id": "GameShowCentral.us@SD",
+      "url": "https://jmp2.uk/plu-5e54187aae660e00093561d6.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Heartland.us@Web",
+      "url": "https://jmp2.uk/plu-61f07513227feb00073ee6bc.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "HotBench.us@SD",
+      "url": "https://jmp2.uk/plu-6036e6e7ac69c400072afca2.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Lifetime.us@East",
+      "url": "https://tvsen7.aynascope.net/lifetime/index.m3u8",
+      "error": "CERT_HAS_EXPIRED"
+    },
+    {
+      "id": "LifetimeAsia.us@SD",
+      "url": "http://nmk.ioapk.com:5050/4gtv-live029/index.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "LiveMusic.us@SD",
+      "url": "https://jmp2.uk/plu-5873fc21cad696fb37aa9054.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "LogoPlutoTV.us@SD",
+      "url": "https://jmp2.uk/plu-5ce5a8954311f992edbe1da2.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Masadrenalina.us@SD",
+      "url": "https://jmp2.uk/plu-687fea9a4fa995eff284a1c8.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MoreTVDrama.us@SD",
+      "url": "https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "More4.uk@SD",
+      "url": "http://82.47.42.44/stream/402/index.m3u8",
+      "error": "ECONNREFUSED"
+    },
+    {
+      "id": "MTVCatfish.us@CA",
+      "url": "https://jmp2.uk/plu-64f8a2a23a0d700008a6ed7b.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MTVenEspanol.us@SD",
+      "url": "https://jmp2.uk/plu-5cf96d351652631e36d4331f.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MTVGlobal.uk@SD",
+      "url": "http://85.14.32.26:8800/udp/239.100.10.67:5000",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "MTVJerseyShore.us@CA",
+      "url": "https://jmp2.uk/plu-68b9b0dbf9cf3d7cb9f56d88.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MTVPlutoTV.us@US",
+      "url": "https://jmp2.uk/plu-5ca672f515a62078d2ec0ad2.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MTVReality.us@CA",
+      "url": "https://jmp2.uk/plu-64f89fcfd661bb00081ba45c.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MTVRidiculousness.us@CA",
+      "url": "https://jmp2.uk/plu-64f9cccf110545000837912e.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MTV2.us@East",
+      "url": "http://198.58.104.90:8989/mtv2/index.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "ParanormalState.us@UK",
+      "url": "https://jmp2.uk/plu-60804d85858bd00007c5d591.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVGameShows.us@SD",
+      "url": "https://jmp2.uk/plu-6036e7c385749f00075dbd3b.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVReality.us@US",
+      "url": "https://jmp2.uk/plu-69fa3faab9c0f0d444e64de3.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVReality.us@CA",
+      "url": "https://jmp2.uk/plu-67922858b83355184c699699.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PopstarTV.us@SD",
+      "url": "https://linear-10.frequency.stream/dist/plex/10/hls/master/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "Roar.us@WKEF",
+      "url": "https://linear-690.frequency.stream/dist/stirr/690/hls/master/playlist.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "Roar.us@WSBTTV",
+      "url": "https://linear-693.frequency.stream/dist/stirr/693/hls/master/playlist.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "TalkinLiveClassicsTV.us@SD",
+      "url": "https://2-fss-1.streamhoster.com/pl_122/206338-3120682-1/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "ThePriceIsRight.us@HD",
+      "url": "https://jmp2.uk/plu-643f035d5a0cd50008361534.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ThePriceIsRight.us@CA",
+      "url": "https://jmp2.uk/plu-64c2214c2a7f2200089a0c4b.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ThePriceIsRightTheBarkerEra.us@SD",
+      "url": "https://jmp2.uk/plu-64c220e15dc1660008a79c96.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TMZ.us@SD",
+      "url": "https://aegis-cloudfront-1.tubi.video/57c1fa3c-566b-4998-b6de-d6de67031d99/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "ToughJobs.us@SD",
+      "url": "https://jmp2.uk/plu-65c69bf23ef47d0008583967.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "VH1QueensofReality.us@SD",
+      "url": "https://jmp2.uk/plu-66abefe5d2d50d00082c7d12.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "YoutooAmerica.us@KVVBLD",
+      "url": "https://2-fss-2.streamhoster.com/pl_138/amlst:201950-1309230/playlist.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "ZeeOne.uk@UK",
+      "url": "https://amg17931-zee-amg17931c6-samsung-au-8872.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeeworld-samsungau/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "ABC.us@KEROTV",
+      "url": "https://aegis-cloudfront-1.tubi.video/69c4e4f9-84fa-43eb-b38e-6d1f9464ca73/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "ABC.us@KGTV",
+      "url": "https://aegis-cloudfront-1.tubi.video/1a352414-3a30-4f42-b14b-c091d02a5e45/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "ABC.us@KGUNTV",
+      "url": "https://aegis-cloudfront-1.tubi.video/a53514a7-f2aa-4d34-802e-c2b5594fc0d7/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "ABC.us@KOATTV",
+      "url": "https://aegis-cloudfront-1.tubi.video/2dba5dd9-4097-45e3-b169-56735cc48476/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "ABC.us@WISNTV",
+      "url": "https://aegis-cloudfront-1.tubi.video/ec903a48-3638-4d0b-ac89-813e147bca58/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "ABC.us@WJLATV",
+      "url": "https://linear-681.frequency.stream/dist/stirr/681/hls/master/playlist.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "ABC.us@WLOS",
+      "url": "https://linear-695.frequency.stream/dist/stirr/695/hls/master/playlist.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "ABC.us@WMARTV",
+      "url": "https://aegis-cloudfront-1.tubi.video/c28d1ca8-9467-4798-81dc-09c1d6e90be1/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "ABC.us@WMURTV",
+      "url": "https://aegis-cloudfront-1.tubi.video/b77ffe96-c5d1-43a7-8687-306ff244d725/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "ABC.us@WPDETV",
+      "url": "https://linear-696.frequency.stream/dist/stirr/696/hls/master/playlist.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "ABC.us@WSYX",
+      "url": "https://linear-689.frequency.stream/dist/stirr/689/hls/master/playlist.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "ABC.us@WTNH",
+      "url": "https://tkx.mp.lura.live/rest/v2/mcp/video/11135425.m3u8?anvack=pDKqMLyG9pVqMkSYRJHWu3XROjAlvR6z&eud=1iqQ+zazzEobWIhmmj6bA8STRJm4HceYQApO7QYBvy9BTps0KI7LuXGD4KK7RLtBTyO8KsbFw40vgX8hrw+xqw==",
+      "error": "not a valid m3u8 (maybe an HTML error page)"
+    },
+    {
+      "id": "ABC.us@WTXLTV",
+      "url": "https://aegis-cloudfront-1.tubi.video/e739361e-fa12-4cac-92f3-e0dbf332cd88/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "Access19.us@SD",
+      "url": "https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "Access4PAC.us@SD",
+      "url": "https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-16/live/stream-4/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "AccessHumboldt.us@SD",
+      "url": "https://rtmp-live-ingest-ap-northeast-2-universe-dacast-com.akamaized.net/transmuxv1/streams/f08fcd45-1d04-9a8c-39ca-f56091820e5c.m3u8",
+      "error": "segment: HTTP 503"
+    },
+    {
+      "id": "AccessSacramentoChannel17.us@SD",
+      "url": "https://reflect-access-sacramento.cablecast.tv/live-7/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "AccessTuolumne.us@SD",
+      "url": "https://reflect-tuolumne.cablecast.tv/live-3/live/stream-1/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "AuroraTV.us@SD",
+      "url": "https://reflect-aurora.cablecast.tv/live-8/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "BATV.us@SD",
+      "url": "https://reflect-batv.cablecast.tv/live-5/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "BBCOne.uk@LondonHD",
+      "url": "http://193.239.186.231/BBC1/index.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "BBCUHD4.uk@SD",
+      "url": "http://45.14.84.37/bbc4/index.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "BIGCivicChannel.us@SD",
+      "url": "https://reflect-brookline-interactive-group.cablecast.tv/live-5/live/stream-2/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "BIGCommunityChannel.us@SD",
+      "url": "https://reflect-brookline-interactive-group.cablecast.tv/live-4/live/stream-1/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "BXOmni.us@SD",
+      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CANTV19.us@SD",
+      "url": "https://cantv.streamguys1.com/cantv/cantv19hls/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "CANTV21.us@SD",
+      "url": "https://cantv.streamguys1.com/cantv/cantv21hls/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "CANTV27.us@SD",
+      "url": "https://cantv.streamguys1.com/cantv/cantv27hls/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "CANTV36.us@SD",
+      "url": "https://cantv.streamguys1.com/cantv/cantv36hls/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "CBS.us@KCCI",
+      "url": "https://aegis-cloudfront-1.tubi.video/8d1f164d-34ef-4f70-b948-ae33826a0aaa/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "CBS.us@KMTVTV",
+      "url": "https://aegis-cloudfront-1.tubi.video/0b16cabe-a8fd-4d91-99e5-3efb7aa740cc/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "CBS.us@KUTV",
+      "url": "https://linear-707.frequency.stream/dist/stirr/707/hls/master/playlist.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "CBS.us@WKRCTV",
+      "url": "https://linear-691.frequency.stream/dist/stirr/691/hls/master/playlist.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "CBS.us@WPEC",
+      "url": "https://linear-692.frequency.stream/dist/stirr/692/hls/master/playlist.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "CBS.us@WTVRTV",
+      "url": "https://aegis-cloudfront-1.tubi.video/d8fc1d6c-fd55-45c8-973b-b7327ee1a6e0/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "CBS.us@WWMT",
+      "url": "https://linear-701.frequency.stream/dist/stirr/701/hls/master/playlist.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "CCX1.us@SD",
+      "url": "http://reflect-ccx.cablecast.tv/live-9/live/stream-1/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CityofLovelandTV.us@SD",
+      "url": "https://reflect-cityofloveland-co.cablecast.tv/live-3/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CMAC1.us@SD",
+      "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-1/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ConcordTV.us@SD",
+      "url": "https://concordca.cablecast.tv/live/stream-2/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CreaTVChannel15.us@SD",
+      "url": "https://reflect-creatv.cablecast.tv/live-13/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CreaTVChannel27.us@SD",
+      "url": "https://reflect-creatv.cablecast.tv/live-19/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CreaTVChannel30.us@SD",
+      "url": "https://reflect-creatv.cablecast.tv/live-16/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CTBPerth.au@SD",
+      "url": "https://live.ctbperth.net.au/hls/0/stream.m3u8",
+      "error": "ERR_TLS_CERT_ALTNAME_INVALID"
+    },
+    {
+      "id": "CTV.ca@CFTODT",
+      "url": "http://stream.cammonitorplus.net/1712/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "CTV2Atlantic.ca@SD",
+      "url": "http://stream.cammonitorplus.net/1731/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "DetroitChannel21.us@SD",
+      "url": "https://reflect-detroit-vod.cablecast.tv/live-9/live/stream-4/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "DetroitChannel68.us@SD",
+      "url": "https://reflect-detroit-vod.cablecast.tv/live-10/live/stream-5/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "FairgroundAICreatorTV.us@SD",
+      "url": "https://jmp2.uk/rok-b484db42f3d31b6dc2f604d453c694a0.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "FCPublicMedia.us@SD",
+      "url": "https://reflect-fcpublicmedia.cablecast.tv/live-5/live/stream-1/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "FCTV.us@SD",
+      "url": "https://reflect-vod-fcgov.cablecast.tv/live-9/live/stream-1/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "Fox.us@KCPQ",
+      "url": "https://aegis-cloudfront-1.tubi.video/cc394198-7bde-43e8-b186-875bc0eb3037/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "Fox.us@KMPHTV",
+      "url": "https://linear-711.frequency.stream/dist/stirr/711/hls/master/playlist.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "Fox.us@KOKHTV",
+      "url": "https://linear-705.frequency.stream/dist/stirr/705/hls/master/playlist.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "Fox.us@WBFF",
+      "url": "https://linear-688.frequency.stream/dist/stirr/688/hls/master/playlist.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "Fox.us@West",
+      "url": "http://stream.cammonitorplus.net/1799/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "GCOtv.us@SD",
+      "url": "https://reflect-golden-co.cablecast.tv/live-3/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "GillettePublicAccessTelevisionChannel190.us@SD",
+      "url": "https://securestream11.champds.com/LIVE/GilletteWYLIVE/GilletteWYLIVE.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "HBTV.us@SD",
+      "url": "https://reflect-huntingtonbeach.cablecast.tv/live-4/live/stream-1/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "HCTVPublicAccessChannel.us@SD",
+      "url": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "KNXVTV611.us@HD",
+      "url": "https://aegis-cloudfront-1.tubi.video/e923f4ce-7229-4e01-a25e-d453993dab82/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "KOCTChannel18.us@SD",
+      "url": "https://securestream10.champds.com/LIVE/KOCTCALIVE/KOCTCALIVE.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "LittleGuyanaTV.us@SD",
+      "url": "https://video1.getstreamhosting.com:1936/8122/8122/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "Littleton8TV.us@SD",
+      "url": "https://ch8.littletongov.org/live-2/live/live.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "MNT.us@WCIV",
+      "url": "https://linear-700.frequency.stream/dist/stirr/700/hls/master/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "MonroeCommunityMediaPublicAccessChannel.us@SD",
+      "url": "https://reflect-monroe-public-access.cablecast.tv/live-3/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "MontgomeryChannel.us@SD",
+      "url": "https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "NBC.us@East",
+      "url": "http://stream.cammonitorplus.net/1785/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "NBC.us@KSBW",
+      "url": "https://aegis-cloudfront-1.tubi.video/8e6af50d-76df-4208-ab8d-3ff8f512cd38/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "NBC.us@KSBY",
+      "url": "https://aegis-cloudfront-1.tubi.video/d5f0543d-5f83-4a69-ba01-c5a68f0c09a1/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "NBC.us@KSNV",
+      "url": "https://linear-708.frequency.stream/dist/stirr/708/hls/master/playlist.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "NBC.us@WBALTV",
+      "url": "https://aegis-cloudfront-1.tubi.video/888aedca-93fb-4aed-bb92-4beb8f1323c6/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "NBC.us@West",
+      "url": "http://stream.cammonitorplus.net/1800/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "NBC.us@WGAL",
+      "url": "https://aegis-cloudfront-1.tubi.video/5d314174-0110-42af-8811-feaae073ea1e/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "NBC.us@WGBATV",
+      "url": "https://aegis-cloudfront-1.tubi.video/b32c0573-4add-4b47-b826-24412d952164/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "NBC.us@WJACTV",
+      "url": "https://linear-698.frequency.stream/dist/stirr/698/hls/master/playlist.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "NBC.us@WLIO",
+      "url": "https://live.field59.com/wlio/wlio1/playlist.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "NBC.us@WOAITV",
+      "url": "https://linear-703.frequency.stream/dist/stirr/703/hls/master/playlist.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "NBC.us@WRDELD",
+      "url": "https://live.field59.com/wrde/wrde1/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "NBC.us@WTMJTV",
+      "url": "https://aegis-cloudfront-1.tubi.video/d4d923f2-17de-4371-b86d-43490499bcdb/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "NBC.us@WTOVTV",
+      "url": "https://linear-699.frequency.stream/dist/stirr/699/hls/master/playlist.m3u8",
+      "error": "HTTP 500"
+    },
+    {
+      "id": "NBC.us@WTVJ",
+      "url": "https://nbculocallive.akamaized.net/hls/live/2037498/miami/stream1/master.m3u8",
+      "error": "segment: HTTP 404 (stale)"
+    },
+    {
+      "id": "NCMMainChannel.us@SD",
+      "url": "https://reflect-npa.cablecast.tv/live-6/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "NCTV79.us@SD",
+      "url": "https://livestream.telvue.com/nctv791/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "OvercomersTV.us@SD",
+      "url": "https://glorystartv.live/Overcomers/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "SCVTV.us@SD",
+      "url": "https://reflect-scvtv.cablecast.tv/live-2/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "SFCommons29.us@SD",
+      "url": "https://reflect-bayarea.cablecast.tv/live-5/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "SFCommons76.us@SD",
+      "url": "https://reflect-bayarea.cablecast.tv/live-6/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "TBCN.us@SD",
+      "url": "https://reflect-tampa-bay-community.cablecast.tv/live-16/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "TelePam.us@SD",
+      "url": "https://watch.haitilive.net/app/2020/telepam/index.fmp4.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "TheBurbankChannel.us@SD",
+      "url": "https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/burbank/G0240_009/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "truTV.us@East",
+      "url": "http://23.237.104.106:8080/USA_TRUTV/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "TVSAPublicChannel.us@SD",
+      "url": "https://edge-f.swagit.com/live/sanantoniotx/live-2-a/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "UvagutTV.ca@SD",
+      "url": "https://hls.uvagut.tv/hls/uvagut/playlist.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "VCAT.us@SD",
+      "url": "https://vallejo.cablecast.tv/live-3/live/live.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "VSCTV.us@SD",
+      "url": "https://reflect-vsctv.cablecast.tv/live-3/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "WillametteFallsMediaCenter.us@SD",
+      "url": "https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "WITN22.us@SD",
+      "url": "https://witn.cablecast.tv/live-4/live/live.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "BBCFourCBeebies.uk@HD",
+      "url": "http://193.46.58.239:8080/CbeebiesHD/index.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "BBCKids.us@SD",
+      "url": "https://dmr1h4skdal9h.cloudfront.net/playlist.m3u8",
+      "error": "HTTP 502"
+    },
+    {
+      "id": "CartoonNetwork.us@East",
+      "url": "https://tvnow.hostless.app/cartoon-network.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "CartoonitoCEE.uk@SD",
+      "url": "http://193.33.39.108:9019/play/a00t",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "CartoonitoCEE.uk@Poland",
+      "url": "http://92.114.85.87:8007/play/a008",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "CBBC.uk@HD",
+      "url": "https://cdn.stmify.com/bbc/stream/CBBC/hevc_iptv_mse_v0.mpd",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "CBeebies.uk@HD",
+      "url": "https://cdn.stmify.com/bbc/stream/CBEEBIES/hevc_iptv_mse_v0.mpd",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "DisneyJunior.us@East",
+      "url": "https://tvnow.hostless.app/disney-junior.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "DisneyXD.us@East",
+      "url": "http://89.187.179.148:826/1368/gXwiagaXda/1672",
+      "error": "ECONNREFUSED"
+    },
+    {
+      "id": "Doraemon.us@SD",
+      "url": "https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8",
+      "error": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR"
+    },
+    {
+      "id": "GiggleMug.us@SD",
+      "url": "https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "KetchupTV.us@SD",
+      "url": "https://d24p9tv2w5yorn.cloudfront.net/vod.m3u8",
+      "error": "HTTP 502"
+    },
+    {
+      "id": "KidoodleTV.ca@SD",
+      "url": "https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.m3u8",
+      "error": "segment: HTTP 403"
+    },
+    {
+      "id": "LucasFriends.us@SD",
+      "url": "https://app.viloud.tv/hls/channel/01e3b17a3605b7c0389411ae3d5dfd6e.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "NCMEducationalKidsChannel.us@SD",
+      "url": "https://reflect-npa.cablecast.tv/live-9/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "NickJr.us@East",
+      "url": "https://tvnow.hostless.app/nick-jr.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "NickJrPlutoTV.us@US",
+      "url": "https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "NickJrPlutoTV.us@CA",
+      "url": "https://jmp2.uk/plu-62bdb75c3afd1200079146a6.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Nickelodeon.uk@SD",
+      "url": "http://93.186.201.93/stream/397/index.m3u8",
+      "error": "ECONNREFUSED"
+    },
+    {
+      "id": "Nickelodeon.us@East",
+      "url": "https://tvnow.hostless.app/nickelodeon.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "NickelodeonPlutoTV.us@SD",
+      "url": "https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Nicktoons.us@East",
+      "url": "https://tvnow.hostless.app/nicktoons.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "Nicktoons.us@CA",
+      "url": "https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PBSKidsEasternCentral.us@SD",
+      "url": "https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8",
+      "error": "no segments listed"
+    },
+    {
+      "id": "PeppaPig.us@SD",
+      "url": "https://jmp2.uk/plu-5d14fb6c84dd37df3b4290c5.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVRetroKid.us@CA",
+      "url": "https://jmp2.uk/plu-6408b41b83f58900081d91ad.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Shinchan.us@SD",
+      "url": "https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8",
+      "error": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR"
+    },
+    {
+      "id": "SpongeBobSquarePants.us@CA",
+      "url": "https://jmp2.uk/plu-63f87d057533d80008ab9549.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TinyPop.uk@Plus1",
+      "url": "http://92.114.85.72:8000/play/a08p",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ToonGoggles.us@SD",
+      "url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "TortuesNinjaTV.us@CA",
+      "url": "https://jmp2.uk/plu-62e9566e27ce19000732ec85.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TotallyTurtles.us@US",
+      "url": "https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TotallyTurtles.us@CA",
+      "url": "https://jmp2.uk/plu-62e95265c9fd030007268fb9.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TransformersTV.us@SD",
+      "url": "https://jmp2.uk/plu-60fb053712f22a0007ff14d2.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TransformersTV.us@CA",
+      "url": "https://jmp2.uk/plu-63da36dea995710008727d4d.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ATL26.us@SD",
+      "url": "https://securestream11.champds.com/LIVE/AtlantaGALIVE/AtlantaGALIVE.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "ATXN1.us@SD",
+      "url": "https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(616d6f49-eaec-6f7e-7186-2bbaf66c69c0)/index.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "ATXN2.us@SD",
+      "url": "https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(f97b5ddc-b7e4-dff8-9f10-8c16d0833639)/index.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "BATVGovernmentTV.us@SD",
+      "url": "https://reflect-batv.cablecast.tv/live-3/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "BrevardGovernmentAccessTV.us@SD",
+      "url": "https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/brevardfl/G2111_002/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "CapitalCityConnectionMontgomery.us@SD",
+      "url": "https://capitalcityconnection.cablecast.tv/live/stream-1/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CGTV.us@SD",
+      "url": "https://champaign-cablecast.cablecast.tv/live/stream-2/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "Channel18GAC.us@SD",
+      "url": "https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-13/live/stream-1/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CityofMonroeGovernmentChannel.us@SD",
+      "url": "https://reflect-monroe-mi-ci.cablecast.tv/live-1/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CityTVWhittier.us@SD",
+      "url": "https://whittier.cablecast.tv/live/stream-1/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CMAC3.us@SD",
+      "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-3/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CollierTV.us@SD",
+      "url": "https://reflect-collier-countyboc.cablecast.tv/live-4/live/stream-1/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "Community12TV.us@SD",
+      "url": "https://lin10.isilive.ca/live/gainesville/live/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "COStv.us@SD",
+      "url": "https://irctv.cablecast.tv/live/stream-1/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CPACEnglish.ca@SD",
+      "url": "https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8",
+      "error": "HTTP 503"
+    },
+    {
+      "id": "DetroitChannel10.us@SD",
+      "url": "https://reflect-detroit-vod.cablecast.tv/live-2/live/stream-6/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "EscambiaCountyTV.us@SD",
+      "url": "https://cpcdn.azureedge.net/ESCAMBIACOFLLIVE1/ESCAMBIACOFLLIVE1/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "FGTV.us@SD",
+      "url": "https://securestream11.champds.com/LIVE/FultonCoGALIVE/FultonCoGALIVE.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "G10TV.us@SD",
+      "url": "https://reflect-jacksonville.cablecast.tv/live-8/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "GalvestonCountyTV.us@SD",
+      "url": "https://edge-f.swagit.com/live/galvestontx/smil:hd-16x9-1-a/playlist.m3u8",
+      "error": "timeout"
+    },
+    {
+      "id": "GillettePublicAccessTelevisionChannel192.us@SD",
+      "url": "https://securestream11.champds.com/LIVE/GilletteWYLIVE2/GilletteWYLIVE2.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "HCTVGovernmentChannel.us@SD",
+      "url": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-2/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "KBRI8.us@SD",
+      "url": "https://brightonco.cablecast.tv/live-4/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "LACityView35.us@SD",
+      "url": "https://reflect-losangeles.cablecast.tv/live-3/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "LakeFrontTV.us@SD",
+      "url": "https://reflect-lakefront-leesburgflorida.cablecast.tv/live-6/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "LegislativeAssemblyofBritishColumbia.ca@SD",
+      "url": "https://cdn3.wowza.com/5/YldIU1hsTlljRWZF/hbs-prim-house-httpo/HouseP.smil/playlist.m3u8",
+      "error": "timeout"
+    },
+    {
+      "id": "LegislativeAssemblyofBritishColumbiaCommitteeA.ca@SD",
+      "url": "https://cdn3.wowza.com/5/YldIU1hsTlljRWZF/hbs-prim-dougfir-httpo/DougFirP.smil/playlist.m3u8",
+      "error": "timeout"
+    },
+    {
+      "id": "LegislativeAssemblyofOntario.ca@SD",
+      "url": "https://temp3.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "LegislativeAssemblyTVNunavut.ca@SD",
+      "url": "http://temp2.isilive.ca/live/nunavut/live-eng/index.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "LexTV.us@SD",
+      "url": "https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/lfucg/G0264_005/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "NCMGovernmentPoliticsChannel.us@SD",
+      "url": "https://reflect-npa.cablecast.tv/live-8/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "PBCTVChannel20.us@SD",
+      "url": "https://pbcvideostreams1.pbc.gov/memfs/1af49f9a-6b90-4ec2-a640-7f65ceebed4a.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "RockyHillChannel16.us@SD",
+      "url": "https://securestream9.champds.com/LIVE/RockyHillCTLIVE/RockyHillCTLIVE.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "SGTV.us@SD",
+      "url": "https://live.seminolecountyfl.gov/live-2/live/stream-1/live.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "StocktonGovTV.us@SD",
+      "url": "https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/stockton/G0044_008/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "Thornton8.us@SD",
+      "url": "https://reflect-thornton.cablecast.tv/live-4/live/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "Yuma77.us@SD",
+      "url": "https://securestream10.champds.com/LIVE/YumaCoAZLIVE/YumaCoAZLIVE.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "CottageLife.ca@SD",
+      "url": "http://185.246.209.113/CottageLife/index.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "CTVLifeChannel.ca@SD",
+      "url": "http://185.246.209.113/ANIMALPLANETHD/index.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "FashionFinds.us@SD",
+      "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "HGTV.us@East",
+      "url": "http://tvsen7.aynascope.net/hgtv/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "HGTVAsia.us@SD",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=99",
+      "error": "not a valid m3u8 (maybe an HTML error page)"
+    },
+    {
+      "id": "KaloopyTV.us@SD",
+      "url": "https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPY/index.m3u8",
+      "error": "ERR_TLS_CERT_ALTNAME_INVALID"
+    },
+    {
+      "id": "RevryNews.us@SD",
+      "url": "https://linear-44.frequency.stream/dist/plex/44/hls/master/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "RFDTV.us@SD",
+      "url": "https://rfdtv-jw.cdn.vustreams.com/live/7cba1a3b-318a-4097-8492-374478370b91/live.isml/7cba1a3b-318a-4097-8492-374478370b91.m3u8",
+      "error": "HTTP 503"
+    },
+    {
+      "id": "80sRewind.us@SD",
+      "url": "https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "90sThrowback.us@SD",
+      "url": "https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "AXNAdria.us@SD",
+      "url": "http://87.238.211.217:2209/stream/104/index.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "AXNBlack.us@Hungary",
+      "url": "http://141.94.193.53/axn_black/index.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "BattlestarGalactica.us@SD",
+      "url": "https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "BETCinema.us@SD",
+      "url": "https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "BETComedyMovies.us@SD",
+      "url": "https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "BETVisionaries.us@SD",
+      "url": "https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Bonanza.us@SD",
+      "url": "https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Bonanza.us@CA",
+      "url": "https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Cinevault80s.us@SD",
+      "url": "https://aegis-cloudfront-1.tubi.video/ea1ab5d1-f554-4f6b-b03f-2611fcd94257/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "ClassicMovieWesterns.us@SD",
+      "url": "https://jmp2.uk/plu-61f33318210549000806a530.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ClassicMoviesChannel.us@SD",
+      "url": "https://jmp2.uk/plu-561c5b0dada51f8004c4d855.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "CTBPerthMoviesChannel.au@SD",
+      "url": "https://movies.ctbperth.net.au/hls/stream.m3u8",
+      "error": "ECONNREFUSED"
+    },
+    {
+      "id": "EbonyTVbyLionsgate.us@SD",
+      "url": "https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "FlicksofFury.us@SD",
+      "url": "https://jmp2.uk/plu-58e55b14ad8e9c364d55f717.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "GirlfriendsFilms.us@SD",
+      "url": "https://jmp2.uk/plu-66ba1e4446762a000855cd87.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "HBO.us@East",
+      "url": "http://tvsen7.aynascope.net/hbo/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "HBOHits.us@East",
+      "url": "http://tvsen7.aynascope.net/hbo2/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "HBOSignatureLatinAmerica.us@SD",
+      "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "KidsMovieClub.us@SD",
+      "url": "https://jmp2.uk/plu-5db0ad56edc89300090d2ebb.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "LifetimeMovies.us@East",
+      "url": "http://23.237.104.106:8080/USA_LMN/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "MagnificentMoviesNetwork.us@SD",
+      "url": "https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "MegaExtrenoHD.us@HD",
+      "url": "https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_extremo.flv",
+      "error": "ECONNRESET"
+    },
+    {
+      "id": "Movies.us@SD",
+      "url": "https://bozztv.com/dvrfl03/hdirect/hdirect-ovair1-movies!/index.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "MovieSphere.us@CA",
+      "url": "https://jmp2.uk/plu-64a3d96f060e830008af6745.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ParamountMovieChannel.us@SD",
+      "url": "https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ParamountPlusPicks.us@SD",
+      "url": "https://jmp2.uk/plu-5ff8c708653d080007361b14.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoClassicMovieWesterns.us@CA",
+      "url": "https://jmp2.uk/plu-66dad50215d2c60008d7afbd.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVAction.us@US",
+      "url": "https://jmp2.uk/plu-561d7d484dc7c8770484914a.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVActionMovies.us@CA",
+      "url": "https://jmp2.uk/plu-62ea3c2e4823db00072788ed.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVComedyMovies.us@CA",
+      "url": "https://jmp2.uk/plu-62ea3d24b8e02600071fa296.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVCrimeDrama.us@SD",
+      "url": "https://jmp2.uk/plu-5f31fd1b4c510e00071c3103.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVCrimeDrama.us@CA",
+      "url": "https://jmp2.uk/plu-62e92708a7ce600007b2676a.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVCrimeMovies.us@SD",
+      "url": "https://jmp2.uk/plu-5f4d8594eb979c0007706de7.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVCultFilms.us@US",
+      "url": "https://jmp2.uk/plu-5c665db3e6c01b72c4977bc2.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVDrama.us@US",
+      "url": "https://jmp2.uk/plu-5b4e92e4694c027be6ecece1.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVDramaMovies.us@CA",
+      "url": "https://jmp2.uk/plu-62bdb0bcd707b9000739d2e5.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVFranchiseFavorites.us@SD",
+      "url": "https://jmp2.uk/plu-68fbf8101d26140175db8b58.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVHorror.us@US",
+      "url": "https://jmp2.uk/plu-569546031a619b8f07ce6e25.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVHorror.us@CA",
+      "url": "https://jmp2.uk/plu-62ea3f8a38acc80007072d26.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVIcons.us@SD",
+      "url": "https://jmp2.uk/plu-64b585f84ea480000838e446.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVReaction.us@SD",
+      "url": "https://jmp2.uk/plu-617b37b361e0fd0008cfd8c5.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVRetroActionMovies.us@CA",
+      "url": "https://jmp2.uk/plu-69a9ae4d3bd16a4ed04240d7.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVRomance.us@US",
+      "url": "https://jmp2.uk/plu-5a66795ef91fef2c7031c599.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVSciFi.us@CA",
+      "url": "https://jmp2.uk/plu-66166cb1307fa30008f275e7.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVSpotlight.us@SD",
+      "url": "https://jmp2.uk/plu-5ba3fb9c4b078e0f37ad34e8.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVStaffPicks.us@SD",
+      "url": "https://jmp2.uk/plu-5f4d863b98b41000076cd061.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVTerror.us@SD",
+      "url": "https://jmp2.uk/plu-5c6dc88fcd232425a6e0f06e.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVThrillers.us@US",
+      "url": "https://jmp2.uk/plu-5b4e69e08291147bd04a9fd7.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVTrendingNow.us@SD",
+      "url": "https://jmp2.uk/plu-673247127d5da5000817b4d6.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVWesterns.us@US",
+      "url": "https://jmp2.uk/plu-5b4e94282d4ec87bdcbb87cd.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVWesterns.us@CA",
+      "url": "https://jmp2.uk/plu-62bdacc96a3751000811842d.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Rawhide.us@SD",
+      "url": "https://jmp2.uk/plu-634f307c7a068e00072c9982.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Rawhide.us@CA",
+      "url": "https://jmp2.uk/plu-65660223635c3c00086c2578.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Runtime.us@SD",
+      "url": "https://jmp2.uk/plu-6086d3f420fc8500075f8dbf.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "StarTrekDeepSpaceNine.us@SD",
+      "url": "https://jmp2.uk/plu-65c69bbfd77d450008c7ffee.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "StarTrekTheNextGeneration.us@SD",
+      "url": "https://jmp2.uk/plu-695c32e61ca20bb8ca802eb9.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "StarTrekVoyager.us@SD",
+      "url": "https://jmp2.uk/plu-634dacf51d90320007fcd5fa.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "StarzCinema.us@East",
+      "url": "http://23.237.104.106:8080/USA_STARZ_CINEMA/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "SummerofMovies.us@CA",
+      "url": "https://jmp2.uk/plu-6654adb1f99922000854388c.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TheWildWildWest.us@SD",
+      "url": "https://jmp2.uk/plu-664e640a0120f40008be4582.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TVLandDrama.us@SD",
+      "url": "https://jmp2.uk/plu-5d40bebc5e3d2750a2239d7e.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TVSFilmNoirNetwork.us@SD",
+      "url": "https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "UniversalComedy.us@SD",
+      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "AXSTV.us@SD",
+      "url": "https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "ClubbingTV.us@France",
+      "url": "https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8",
+      "error": "HTTP 504"
+    },
+    {
+      "id": "ConcertChannel.us@SD",
+      "url": "https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "GMTV.us@SD",
+      "url": "https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "MTVBiggestPop.us@CA",
+      "url": "https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MTVFlowLatino.us@SD",
+      "url": "https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MTVSpankinNew.us@US",
+      "url": "https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MTVSpankinNew.us@CA",
+      "url": "https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "StrykTV.us@HD",
+      "url": "https://fffffff110156200.tvustream.com:8298/ryfy.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "Thats70s.uk@HD",
+      "url": "https://jmp2.uk/plu-69ef53e12f4d2b4f9c582e76.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Thats70s.uk@SD",
+      "url": "http://92.114.85.72:8000/play/a0lc",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "Thats80s.uk@SD",
+      "url": "https://jmp2.uk/plu-69ef54f3c700cf0140272def.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Vevo70s.us@SD",
+      "url": "https://amg00056-vevotv-vevo70saunz-samsungau-xzszd.amagi.tv/playlist/amg00056-vevotv-vevo70saunz-samsungau/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "Vevo80s.us@SD",
+      "url": "https://amg00056-vevotv-vevo80saunz-samsungau-rp5e3.amagi.tv/playlist/amg00056-vevotv-vevo80saunz-samsungau/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "Vevo90s.us@SD",
+      "url": "https://amg00056-vevotv-vevo90saunz-samsungau-n6a0d.amagi.tv/playlist/amg00056-vevotv-vevo90saunz-samsungau/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "Vevo2K.us@SD",
+      "url": "https://d1s6jz7jeei17.cloudfront.net/playlist/amg00056-vevotv-vevo2kau-samsungau/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "VevoCountry.us@SD",
+      "url": "https://amg00056-vevotv-vevocountryau-samsungau-ktmqm.amagi.tv/playlist/amg00056-vevotv-vevocountryau-samsungau/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "VevoHipHop.us@SD",
+      "url": "https://d3vgs3ro3x6v8a.cloudfront.net/Vevo_Hip_Hop.m3u8",
+      "error": "segment: HTTP 403"
+    },
+    {
+      "id": "VevoPop.us@SD",
+      "url": "https://d128y56w6v2kax.cloudfront.net/playlist/amg00056-vevotv-vevopopau-samsungau/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "VevoRB.us@SD",
+      "url": "https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8",
+      "error": "segment: HTTP 403"
+    },
+    {
+      "id": "VevoRetroRock.us@SD",
+      "url": "https://d2lyea6if8kkz9.cloudfront.net/playlist/amg00056-vevotv-vevoretrorockau-samsungau/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "VevoTrueSchoolHipHop.us@SD",
+      "url": "https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "XITE90sThrowback.us@SD",
+      "url": "https://d284aawtm5vi48.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fjdfi2br1jtq7/XITE_90s_Throwback.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "YoMTV.us@SD",
+      "url": "https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "YoMTV.us@CA",
+      "url": "https://jmp2.uk/plu-654102ed770cf1000866c307.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "2GB.au@SD",
+      "url": "https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "30ALionelNation.us@SD",
+      "url": "https://30a-tv.com/ln.m3u8",
+      "error": "segment: HTTP 404 (stale)"
+    },
+    {
+      "id": "30ALoomeredTV.us@SD",
+      "url": "https://30a-tv.com/loomer.m3u8",
+      "error": "segment: HTTP 404 (stale)"
+    },
+    {
+      "id": "3AW.au@SD",
+      "url": "https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "6PR.au@SD",
+      "url": "https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "ABCNewsLive.us@SD",
+      "url": "https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ABCNewsLive1.us@SD",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "ABCNewsLive10.us@SD",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023569/abcnewshudson10/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "ABCNewsLive2.us@SD",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023561/abcnewshudson2/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "ABCNewsLive3.us@SD",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023562/abcnewshudson3/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "ABCNewsLive4.us@SD",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023563/abcnewshudson4/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "ABCNewsLive5.us@SD",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023564/abcnewshudson5/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "ABCNewsLive6.us@SD",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023565/abcnewshudson6/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "ABCNewsLive7.us@SD",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023566/abcnewshudson7/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "ABCNewsLive8.us@SD",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023567/abcnewshudson8/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "ABCNewsLive9.us@SD",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023568/abcnewshudson9/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "BBCNews.uk@Europe",
+      "url": "http://46.32.176.50/bbcworld/index.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "BBCNews.uk@UKHD",
+      "url": "http://45.153.96.44:8001",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "BEKNews.us@SD",
+      "url": "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8",
+      "error": "HTTP 421"
+    },
+    {
+      "id": "BlazeLive.us@SD",
+      "url": "https://jmp2.uk/plu-5e46fba0c43b0d00096e5ac1.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "BXInform.us@SD",
+      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CBSNews247.us@SD",
+      "url": "https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "CBSNewsBayArea.us@SD",
+      "url": "https://cbsn-sf.cbsnstream.cbsnews.com/out/v1/dac63c1abb3f4a2dac9f508f44bb072a/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "CBSNewsBoston.us@SD",
+      "url": "https://cbsn-bos.cbsnstream.cbsnews.com/out/v1/589d66ec6eb8434c96c28de0370d1326/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "CBSNewsChicago.us@SD",
+      "url": "https://cbsn-chi.cbsnstream.cbsnews.com/out/v1/b2fc0d5715d54908adf07f97d2616646/master.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CBSNewsColorado.us@SD",
+      "url": "https://cbsn-den.cbsnstream.cbsnews.com/out/v1/2e49baf2906244ecb01b07d9885fbe7a/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "CBSNewsDetroit.us@SD",
+      "url": "https://cbsn-det.cbsnstream.cbsnews.com/out/v1/169f5c001bc74fa7a179b19c20fea069/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "CBSNewsLosAngeles.us@SD",
+      "url": "https://cbsn-la.cbsnstream.cbsnews.com/out/v1/57b6c4534a164accb6b1872b501e0028/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "CBSNewsMiami.us@SD",
+      "url": "https://cbsn-mia.cbsnstream.cbsnews.com/out/v1/ac174b7938264d24ae27e56f6584bca0/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "CBSNewsMinnesota.us@SD",
+      "url": "https://cbsn-min.cbsnstream.cbsnews.com/out/v1/76518f06941246ba810c8d175600bf74/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "CBSNewsNewYork.us@SD",
+      "url": "https://cbsn-ny.cbsnstream.cbsnews.com/out/v1/ec3897d58a9b45129a77d67aa247d136/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "CBSNewsPhilly.us@SD",
+      "url": "https://cbsn-phi.cbsnstream.cbsnews.com/out/v1/5c9ad3e215984b0e9ad845b335216b72/master.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CBSNewsPittsburgh.us@SD",
+      "url": "https://cbsn-pit.cbsnstream.cbsnews.com/out/v1/6966dabf8150405ab26f854e3cd6a2b8/master.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CNN.us@SD",
+      "url": "https://tvsen6.aynaott.com/cnn/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "CNNInternational.us@SouthAsia",
+      "url": "http://103.253.74.210:7070/stream/115/index.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "CP24.ca@SD",
+      "url": "https://tvsen6.aynaott.com/cp24/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "FoxNewsChannel.us@SD",
+      "url": "https://tvsen6.aynaott.com/foxnews/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "FoxNewsInternational.us@SD",
+      "url": "http://103.253.74.210:7070/stream/124/index.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "LindellTV.us@SD",
+      "url": "https://rumble.com/live-hls/6v67mu/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "NewsoftheWorld.us@Global",
+      "url": "https://nowhls.wns.live/hls/stream.m3u8",
+      "error": "ERR_TLS_CERT_ALTNAME_INVALID"
+    },
+    {
+      "id": "News12NewYork.us@SD",
+      "url": "https://aegis-cloudfront-1.tubi.video/97fbb992-c212-4164-8406-abb6f731e517/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "Newsy.us@SD",
+      "url": "https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "TODAYAllDay.us@SD",
+      "url": "https://d37kx062o4ii0p.cloudfront.net/master.m3u8",
+      "error": "HTTP 502"
+    },
+    {
+      "id": "WPLG101.us@HD",
+      "url": "https://pubads.g.doubleclick.net/ssai/event/tQD6w9OJQVOobcyV3Dammw/master.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "OutdoorChannel.us@SD",
+      "url": "https://amg00718-outdoorchannela-outdoortv-samsungau-uc7mp.amagi.tv/playlist/amg00718-outdoorchannela-outdoortv-samsungau/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "BXInspire.us@SD",
+      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "EmanChannel.uk@SD",
+      "url": "https://ap02.iqplay.tv:8082/iqb8002/3m9n/playlist.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "HopeChannelAustralia.au@SD",
+      "url": "https://videodelivery.net/9fb3596948ddf463fde0ec4b85625b24/manifest/video.m3u8",
+      "error": "Cannot read properties of null (reading 'getReader')"
+    },
+    {
+      "id": "Hope4LifeTV.us@SD",
+      "url": "http://144.217.14.88/hls/hope4life.m3u8",
+      "error": "ERR_TLS_CERT_ALTNAME_INVALID"
+    },
+    {
+      "id": "IslamChannel.uk@SD",
+      "url": "https://live.islamchannel.tv/live11/islamtv_english/bitrate1.isml/live.m3u8",
+      "error": "CERT_HAS_EXPIRED"
+    },
+    {
+      "id": "LivingFaithTV.us@SD",
+      "url": "https://cdn-unified-hls.streamspot.com/ingest1/0b5c0f18e9/playlist.m3u8?origin=1",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "LLBNHisLight.us@SD",
+      "url": "https://brightstar-hislight-pull-secure.akamaized.net/brightstarhislight/stream.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "MTA1World.uk@SD",
+      "url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8",
+      "error": "segment: HTTP 404 (stale)"
+    },
+    {
+      "id": "MTA2Europe.uk@SD",
+      "url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8",
+      "error": "segment: HTTP 404 (stale)"
+    },
+    {
+      "id": "MTA6Asia.uk@SD",
+      "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "MTA7Asia.uk@SD",
+      "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "OCNTV.us@SD",
+      "url": "https://5d12bc59c4748.streamlock.net/redirect/ocnbroadcasting.com/ocnbroadcasting2?type=m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "PTLTVNetwork.us@SD",
+      "url": "https://storage.sardius.media/archives/-KyMV-J0vDqnClcSXs8p/events/site_1a4721d3BA/playlist.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "RadioTelePuissance.us@SD",
+      "url": "https://video1.getstreamhosting.com:1936/8560/8560/playlist.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "TBN.us@East",
+      "url": "https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/fCGf6ROk/live.isml/.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "TBNInspire.us@SD",
+      "url": "https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/yfFI83Xz/live.isml/.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "TCT.us@SD",
+      "url": "https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "DiscoveryScienceEurope.uk@UK",
+      "url": "http://37.49.224.5/stream/9/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "BarRescue.us@CA",
+      "url": "https://jmp2.uk/plu-655f2ee6c0fc88000877d26c.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Baywatch.us@US",
+      "url": "https://amg00145-fremantlemedian-baywatch-samsungau-gtsd6.amagi.tv/playlist/amg00145-fremantlemedian-baywatch-samsungau/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "BeverlyHills90210.us@SD",
+      "url": "https://jmp2.uk/plu-5f4d83e0a382c00007bc02e7.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "BeyondBeliefFactorFiction.us@UK",
+      "url": "https://jmp2.uk/plu-611f85396abc84000738417b.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "BlackInkCrew.us@SD",
+      "url": "https://jmp2.uk/plu-5d51e2bceca5b4b2c0e06c50.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "BlueBloods.us@SD",
+      "url": "https://jmp2.uk/plu-61b3b8c645b45d0007a9bb8d.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Cheers.us@CA",
+      "url": "https://jmp2.uk/plu-62bdb7f0db2eb30007376d4d.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ColdCaseFiles.us@SD",
+      "url": "https://aegis-cloudfront-1.tubi.video/1e764712-0649-4946-bd7e-f1bbba3be6fa/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "Cops.us@SD",
+      "url": "https://langleyproductions-cops-2-eu.rakuten.wurl.tv/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "CSI.us@SD",
+      "url": "https://jmp2.uk/plu-5efbd29e4aa26700076c0d06.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "CSIMiami.us@SD",
+      "url": "https://jmp2.uk/plu-62f54c11b3af68000702c304.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "CSINY.us@SD",
+      "url": "https://jmp2.uk/plu-62f54c6439183b000769fb8f.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Degrassi.us@US",
+      "url": "https://d3537vnymvfque.cloudfront.net/playlist.m3u8",
+      "error": "HTTP 502"
+    },
+    {
+      "id": "DocMartin.us@CA",
+      "url": "https://jmp2.uk/plu-62e922f6675f71000736db3b.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "DogtheBountyHunter.us@US",
+      "url": "https://aegis-cloudfront-1.tubi.video/ff0ad399-75ed-42ba-8c60-75bb6cb8c929/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "DuckDynasty.us@UK",
+      "url": "https://amg00276-amg00276c2-rakuten-uk-3449.playouts.now.amagi.tv/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "Dynasty.us@SD",
+      "url": "https://jmp2.uk/plu-64d1606b4c5ed80008e3b8b9.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "FamilyTies.us@SD",
+      "url": "https://jmp2.uk/plu-5f77939a630f530007dde654.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Farscape.us@SD",
+      "url": "https://jmp2.uk/plu-699c1b4c9c3b075ecd513139.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "FeelGoodDrama.us@SD",
+      "url": "https://jmp2.uk/plu-65775af3b3801200084a3aa4.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Frasier.us@CA",
+      "url": "https://jmp2.uk/plu-62f4f90e39183b000769f12b.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "GhostDimension.us@UK",
+      "url": "https://jmp2.uk/plu-619e1bb3e9af5a0007f235ad.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Gunsmoke.us@SD",
+      "url": "https://jmp2.uk/plu-60f75771dfc72a00071fd0e0.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "HappyDays.us@SD",
+      "url": "https://jmp2.uk/plu-5f7794162a4559000781fc12.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "HappyDays.us@CA",
+      "url": "https://jmp2.uk/plu-62e917b5e354cf0007b97a67.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "HauntTV.ca@CA",
+      "url": "https://jmp2.uk/plu-63934c218ef524000757b122.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "HighwaytoHeaven.us@UK",
+      "url": "https://jmp2.uk/plu-68bff9a63efb41cd97562e46.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "HomeMadeNation.us@SD",
+      "url": "https://jmp2.uk/plu-5dc1cb279c91420009db261d.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "HomicideHunter.us@UK",
+      "url": "https://jmp2.uk/plu-619e21b213ef6b0007d8c17a.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "iCarly.us@SD",
+      "url": "https://jmp2.uk/plu-6450209d939a5900084dba1d.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Investiga.us@US",
+      "url": "https://jmp2.uk/plu-5cf96b8f4f1ca3f0629f4bf1.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "IronChef.us@US",
+      "url": "https://jmp2.uk/plu-6582f8dadfed030008e5a93d.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "JAG.us@CA",
+      "url": "https://jmp2.uk/plu-66a105f4a79dea0008aa5e0f.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "JerseyShore.us@SD",
+      "url": "https://jmp2.uk/plu-609bfa51fbecc1000733152e.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "JohnnyCarsonTV.us@SD",
+      "url": "https://aegis-cloudfront-1.tubi.video/475550ae-8708-46a5-a7c3-54acb3d91480/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "LoveHipHop.us@SD",
+      "url": "https://jmp2.uk/plu-5d51ddf0369acdb278dfb05e.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MarriedwithChildren.us@UK",
+      "url": "https://jmp2.uk/plu-66bb3212fe11e5000883ea6b.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Matlock.us@SD",
+      "url": "https://jmp2.uk/plu-60f754f98185580007eb0754.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Matlock.us@CA",
+      "url": "https://jmp2.uk/plu-63da365f60bc8f0008a50f44.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MissionImpossible.us@SD",
+      "url": "https://jmp2.uk/plu-5f77977bd924d80007eee60c.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MissionImpossible.us@CA",
+      "url": "https://jmp2.uk/plu-62ea43aa0c43540007f2db96.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MoreTrueCrime.us@SD",
+      "url": "https://jmp2.uk/plu-6532e6a9bdf3cf000887ab29.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MTVDating.us@CA",
+      "url": "https://jmp2.uk/plu-64f8a0c230ab3300084369b8.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "NashBridges.us@SD",
+      "url": "https://jmp2.uk/plu-666021cccb3ea10008406866.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Nashville.us@CA",
+      "url": "https://jmp2.uk/plu-65cf8d7428730900087c5907.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "NCIS.us@CA",
+      "url": "https://jmp2.uk/plu-62f4f5de1c100100075665ef.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "NCISLosAngeles.us@CA",
+      "url": "https://jmp2.uk/plu-66a106c8a79dea0008aa5ef3.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Nosey.us@UK",
+      "url": "https://jmp2.uk/plu-5dc2ba1a9c91420009db4858.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PerryMason.us@SD",
+      "url": "https://jmp2.uk/plu-6197086891ddd4000739941a.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PerryMason.us@CA",
+      "url": "https://jmp2.uk/plu-63e20bd160bc8f0008b4c949.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVAdventure.us@US",
+      "url": "https://jmp2.uk/plu-69d7ebb726eeec84158e28cb.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVAdventure.us@CA",
+      "url": "https://jmp2.uk/plu-653bdb0fbdf3cf00089cc395.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVFantastic.us@SD",
+      "url": "https://jmp2.uk/plu-5b64a245a202b3337f09e51d.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVFBI.us@CA",
+      "url": "https://jmp2.uk/plu-693adae77f21340ef9746f56.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVHometownDrama.us@SD",
+      "url": "https://jmp2.uk/plu-69d6c7befde57cd5ba0160c3.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVLives.us@US",
+      "url": "https://jmp2.uk/plu-5d8beeb39b5d5d5f8c672530.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVMilitary.us@SD",
+      "url": "https://jmp2.uk/plu-5bb3fea0f711fd76340eebff.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVSanctuary.us@SD",
+      "url": "https://jmp2.uk/plu-63eb57d6c111bc0008fe2658.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVStorageWars.us@SD",
+      "url": "https://jmp2.uk/plu-6887aaf4e3703b7d42b71a1e.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVTheTwilightZone.us@SD",
+      "url": "https://jmp2.uk/plu-67352ed93a61d4000881f9fa.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVTrueCrime.us@US",
+      "url": "https://jmp2.uk/plu-5812be1c249444e05d09cc50.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVTrueCrime.us@CA",
+      "url": "https://jmp2.uk/plu-62e9289f8d467f0007fbc701.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVWipeout.us@SD",
+      "url": "https://jmp2.uk/plu-6909e5c3a3a4b49706b8373b.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "StarTrek.us@US",
+      "url": "https://jmp2.uk/plu-5efbd39f8c4ce900075d7698.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "SupernaturalDrama.us@SD",
+      "url": "https://jmp2.uk/plu-5f24662bebe0f0000767de32.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TPlusE.ca@SD",
+      "url": "http://185.246.209.113/T+E/index.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "TelemundoTelenovelasClasicas.us@SD",
+      "url": "https://jmp2.uk/plu-5cf96cc422df39f1a338d165.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TheAddamsFamily.us@SD",
+      "url": "https://jmp2.uk/plu-5d81607ab737153ea3c1c80e.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TheAmazingRace.us@SD",
+      "url": "https://jmp2.uk/plu-5f21e8a6e2f12b000755afdb.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TheBobRossChannel.us@SD",
+      "url": "https://aegis-cloudfront-1.tubi.video/45301c94-0d40-4cbb-b342-f5dc7949d76c/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "TheChallenge.us@SD",
+      "url": "https://jmp2.uk/plu-5d48685da7e9f476aa8a1888.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TheChallenge.us@CA",
+      "url": "https://jmp2.uk/plu-64f8a22a3efb510008245df0.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TheChatShowChannel.uk@SD",
+      "url": "https://amg00426-littledotstudio-thechatshow-samsungnz-uqmtt.amagi.tv/playlist/amg00426-littledotstudio-thechatshow-samsungnz/playlist.m3u8",
+      "error": "ENOTFOUND"
+    },
+    {
+      "id": "TheConners.us@SD",
+      "url": "https://jmp2.uk/plu-66e2a94d167a8b000813485d.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TheJudgeJudyChannel.us@SD",
+      "url": "https://jmp2.uk/plu-6283d51144ad8f0007fa382d.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TheJudgeJudyChannel.us@CA",
+      "url": "https://jmp2.uk/plu-62e92e536f28870007fa9b3a.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TheNewDetectives.us@US",
+      "url": "https://jmp2.uk/plu-5aea40b35126c2157123aa64.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TheNewDetectives.us@CA",
+      "url": "https://jmp2.uk/plu-62bdabbc5611f2000761ca30.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TheRifleman.us@SD",
+      "url": "https://jmp2.uk/plu-5e825550e758c700077b0aef.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ThreesCompany.us@SD",
+      "url": "https://jmp2.uk/plu-5ef3977e5d773400077de284.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "ThreesCompany.us@CA",
+      "url": "https://jmp2.uk/plu-64ca723a2bc49300081a8966.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TinyHouseNation.us@SD",
+      "url": "https://jmp2.uk/plu-6540ff4f7312a40008297b59.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Tosh0.us@SD",
+      "url": "https://jmp2.uk/plu-5dae084727c8af0009fe40a4.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TrueCrimeNetwork.us@WCVBTV",
+      "url": "https://aegis-cloudfront-1.tubi.video/c2e3094d-ad56-4c5f-9655-cd80df71fbab/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "UAlibi.uk@SD",
+      "url": "http://92.114.85.72:8000/play/a0bi",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "UniversalCrime.us@East",
+      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcrime/playlist.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "UnsolvedMysteries.us@UK",
+      "url": "https://jmp2.uk/plu-5bd05b4694d45d266bc951f2.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "WeedsNurseJackie.us@SD",
+      "url": "https://jmp2.uk/plu-688a44cf5d73ec0a3f49718b.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "WildNOut.us@SD",
+      "url": "https://jmp2.uk/plu-5d48678d34ceb37d3c458a55.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "WildatHeart.us@UK",
+      "url": "https://jmp2.uk/plu-60817936fd2d70000763d2b2.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TVSN.au@SD",
+      "url": "https://tvsnhlslivetest.akamaized.net/hls/live/2034711/TVSN-MSL4/master.m3u8",
+      "error": "variant: HTTP 404"
+    },
+    {
+      "id": "TVSNBeauty.au@SD",
+      "url": "https://live-tvsn.simplestreamcdn.com/live12/tvsnbeauty/bitrate1.isml/.m3u8",
+      "error": "timeout"
+    },
+    {
+      "id": "beINSportsUSA.us@SD",
+      "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "BEKSports.us@West",
+      "url": "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8",
+      "error": "HTTP 421"
+    },
+    {
+      "id": "BellatorMMA.us@SD",
+      "url": "https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "CBSSportsHQ.us@SD",
+      "url": "https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "DAZN1.uk@Germany",
+      "url": "http://45.142.104.86/stream/25/index.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "DAZN2.uk@Germany",
+      "url": "http://45.142.104.86/stream/15/index.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "DAZNCombat.uk@SD",
+      "url": "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "FIFAPlus.uk@English",
+      "url": "https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "FightNetwork.ca@SD",
+      "url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8",
+      "error": "HTTP 504"
+    },
+    {
+      "id": "FoxDeportes.us@SD",
+      "url": "http://23.237.104.106:8080/USA_FOX_DEPORTES/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "FoxSports2.us@HD",
+      "url": "https://tvsen7.aynascope.net/foxsports2/index.m3u8",
+      "error": "CERT_HAS_EXPIRED"
+    },
+    {
+      "id": "GolfChannel.us@SD",
+      "url": "https://tvsen6.aynaott.com/golfchannel/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "HardKnocks.ca@SD",
+      "url": "https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Hard-Knocks-DistroTV/109.m3u8?ads.vf=6pOF6kgy418",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "MarqueeSportsNetwork.us@SD",
+      "url": "https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "MLB.us@SD",
+      "url": "https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MLBStrikeZone.us@SD",
+      "url": "http://23.237.104.106:8080/USA_MLB_STRIKE_ZONE/index.m3u8",
+      "error": "timeout"
+    },
+    {
+      "id": "MMATV.us@SD",
+      "url": "http://31.148.48.15/M1_Global/index.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "MonsterJam.us@SD",
+      "url": "https://jmp2.uk/plu-65bcc9c8d77d450008b34c6b.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "MSG.us@SD",
+      "url": "http://23.237.104.106:8080/USA_MSG/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "NFLChannel.us@SD",
+      "url": "https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "NFLNetwork.us@SD",
+      "url": "http://198.58.104.90:8989/nfl/index.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "Overtime.us@SD",
+      "url": "https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8",
+      "error": "HTTP 502"
+    },
+    {
+      "id": "PBRRidePass.us@SD",
+      "url": "https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PFLMMA.us@SD",
+      "url": "https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVCompetition.us@SD",
+      "url": "https://jmp2.uk/plu-603fde9026ecbf0007752c2c.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PlutoTVSnooker900.us@CA",
+      "url": "https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "PokerGo.us@US",
+      "url": "https://jmp2.uk/plu-5fc54366b04b2300072e31af.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "Racingcom.au@SD",
+      "url": "https://racingvic-i.akamaized.net/hls/live/598695/racingvic/index1500.m3u8",
+      "error": "HTTP 400"
+    },
+    {
+      "id": "SetantaSports.uk@SD",
+      "url": "http://stream.mcquack.net/313/index.m3u8",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "SkySportsF1.uk@SD",
+      "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "SkySportsNews.uk@SD",
+      "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "SkySportsNFL.uk@SD",
+      "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "TennisChannel.us@Plus2",
+      "url": "https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "TNTSports1.uk@SD",
+      "url": "http://37.49.224.5/stream/1/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "TNTSports2.uk@SD",
+      "url": "http://37.49.224.5/stream/2/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "TNTSports3.uk@SD",
+      "url": "http://37.49.224.5/stream/3/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "TNTSports4.uk@SD",
+      "url": "http://37.49.224.5/stream/4/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "TSN4.ca@SD",
+      "url": "http://109.104.153.220/TSN-4/index.m3u8",
+      "error": "ECONNREFUSED"
+    },
+    {
+      "id": "USANetwork.us@East",
+      "url": "http://200.32.231.178/USA_NETWORK/index.m3u8",
+      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "id": "Willow.us@SD",
+      "url": "http://tvsen5.aynascope.net/willowhd/index.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "AlabamaWeatherNetwork.us@SD",
+      "url": "https://alwxnet-ott-proxy.cloud9streaming.com/alwxnet/live/playlist.m3u8",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "TheWeatherNetwork.ca@SD",
+      "url": "https://jmp2.uk/plu-63da370e2e477400081cf8b6.m3u8",
+      "error": "HTTP 429"
+    }
+  ]
+}
